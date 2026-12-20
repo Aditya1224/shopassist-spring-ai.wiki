@@ -1,4 +1,4 @@
-# CCAR-F Study Notes – ShopAssist
+# CCAR-F Study Notes
 ## Concepts, Why They Matter, Where They Are Used, and End-to-End Workflows
 
 # 1. Agentic Architecture – The Support Agent
